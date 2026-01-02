@@ -8,6 +8,8 @@
 
 ### Example 
 ```
+git clone https://github.com/colliell/Libby-cover-grid-maker.git
+cd Libby-cover-grid-maker
 go build .
 ./libby_covers --delete --filename example/libbytag.json
 Starting...
@@ -20,4 +22,4 @@ Deleted 56 images
 
 See example input "libbytag.json" file and output grid of covers in example/ directory 
 
-> Note: to get this file from the Libby app, go to your tag -> ACTIONS (top right corner) -> Export tag -> Data (JSON) (in iOS, but probably similar for other app types)
+> Note: to get this json file from the Libby app, go to your tag -> ACTIONS (top right corner) -> Export tag -> Data (JSON) (in iOS, but probably similar for other app types)
