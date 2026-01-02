@@ -1,0 +1,1299 @@
+{
+  "version": 1,
+  "tag": {
+    "name": "Read",
+    "description": "Books I read (and finished)",
+    "timestamp": 1741334492091,
+    "UUID": "b96d3bf6-ac51-422b-a83a-a467a19f75e5"
+  },
+  "titles": [
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0293-1/{33819BF3-330A-4331-8C80-3B589475069B}Img100.jpg",
+        "title": "The Empire of Gold",
+        "color": "#034635",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Empire of Gold",
+        "url": "https://share.libbyapp.com/title/5019558",
+        "titleId": "5019558"
+      },
+      "author": "S. A. Chakraborty",
+      "publisher": "HarperCollins",
+      "isbn": "9780062678188",
+      "timestamp": 1767169076659,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0111-1/{E18C01BE-A4DC-4CB2-87EA-CAE83F878CAD}IMG100.JPG",
+        "title": "Normal People",
+        "color": "#61AF38",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Normal People",
+        "url": "https://share.libbyapp.com/title/4357510",
+        "titleId": "4357510"
+      },
+      "author": "Sally Rooney",
+      "publisher": "Crown",
+      "isbn": "9781984822192",
+      "timestamp": 1765868748313,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0111-1/{53102E0C-AC34-44B2-A219-18A749FE2D0E}IMG100.JPG",
+        "title": "Atmosphere",
+        "color": "#5CC0E2",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Atmosphere",
+        "url": "https://share.libbyapp.com/title/11291443",
+        "titleId": "11291443"
+      },
+      "author": "Taylor Jenkins Reid",
+      "publisher": "Random House Publishing Group",
+      "isbn": "9780593158722",
+      "timestamp": 1764565895691,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/2390-1/{45631CD0-5B29-4C4E-9857-6B14A7259351}IMG100.JPG",
+        "title": "The Women",
+        "color": "#CFAB61",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Women",
+        "url": "https://share.libbyapp.com/title/9768977",
+        "titleId": "9768977"
+      },
+      "author": "Kristin Hannah",
+      "publisher": "St. Martin's Publishing Group",
+      "isbn": "9781250178657",
+      "timestamp": 1764141540439,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0044-1/{5E1EF2E1-9245-423E-AA40-1D641B746537}Img100.jpg",
+        "title": "Gentlemen Prefer Blondes",
+        "color": "#68B1A0",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Gentlemen Prefer Blondes",
+        "url": "https://share.libbyapp.com/title/3066914",
+        "titleId": "3066914"
+      },
+      "author": "Anita Loos",
+      "publisher": "Liveright",
+      "isbn": "9781631493027",
+      "timestamp": 1763708983281,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0293-1/{CA2B193A-EEA5-488A-A01E-D10934060C39}Img100.jpg",
+        "title": "The Kingdom of Copper",
+        "color": "#010028",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Kingdom of Copper",
+        "url": "https://share.libbyapp.com/title/3939984",
+        "titleId": "3939984"
+      },
+      "author": "S. A. Chakraborty",
+      "publisher": "HarperCollins",
+      "isbn": "9780062678157",
+      "timestamp": 1763281290404,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/2390-1/{9E5EE1AB-68DA-401E-82A3-DF9E92601D27}IMG100.JPG",
+        "title": "Some Desperate Glory",
+        "color": "#160B05",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Some Desperate Glory",
+        "url": "https://share.libbyapp.com/title/8906336",
+        "titleId": "8906336"
+      },
+      "author": "Emily Tesh",
+      "publisher": "Tor Publishing Group",
+      "isbn": "9781250834997",
+      "timestamp": 1762038694525,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0293-1/{60DD1A9A-4BC8-474E-B3AA-468B0908AA66}Img100.jpg",
+        "title": "The Song of Achilles",
+        "color": "#06ADBF",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Song of Achilles",
+        "url": "https://share.libbyapp.com/title/676344",
+        "titleId": "676344"
+      },
+      "author": "Madeline Miller",
+      "publisher": "HarperCollins",
+      "isbn": "9780062060631",
+      "timestamp": 1761291132856,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0439-1/{7165A897-BD43-4C4C-B312-9845F7362029}IMG100.JPG",
+        "title": "Ripe",
+        "color": "#CEC3C1",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Ripe",
+        "url": "https://share.libbyapp.com/title/9313023",
+        "titleId": "9313023"
+      },
+      "author": "Sarah Rose Etter",
+      "publisher": "Scribner",
+      "isbn": "9781668011652",
+      "timestamp": 1760686483480,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0111-1/{274AD31C-83B7-4851-9392-7D3044A62B30}IMG100.JPG",
+        "title": "Detransition, Baby",
+        "color": "#3F8978",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Detransition, Baby",
+        "url": "https://share.libbyapp.com/title/5089541",
+        "titleId": "5089541"
+      },
+      "author": "Torrey Peters",
+      "publisher": "Random House Publishing Group",
+      "isbn": "9780593133392",
+      "timestamp": 1760172916065,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/6251-1/{E225B801-A362-4FEA-9C9B-E9BB0369B29C}IMG100.JPG",
+        "title": "Boulder",
+        "color": "#010302",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Boulder",
+        "url": "https://share.libbyapp.com/title/9807150",
+        "titleId": "9807150"
+      },
+      "author": "Eva Baltasar",
+      "publisher": "And Other Stories",
+      "isbn": "9781913505394",
+      "timestamp": 1759562505090,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0017-1/{69075C11-F791-430F-8DEB-62ACC5E349F5}Img100.jpg",
+        "title": "Circe",
+        "color": "#170900",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Circe",
+        "url": "https://share.libbyapp.com/title/3390977",
+        "titleId": "3390977"
+      },
+      "author": "Madeline Miller",
+      "publisher": "Little, Brown and Company",
+      "isbn": "9780316556330",
+      "timestamp": 1759387034274,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/2390-1/{5D67CED5-6BE2-4846-AE1B-0C3DDFF83434}IMG100.JPG",
+        "title": "A Psalm for the Wild-Built",
+        "color": "#80672F",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "A Psalm for the Wild-Built",
+        "url": "https://share.libbyapp.com/title/5704689",
+        "titleId": "5704689"
+      },
+      "author": "Becky Chambers",
+      "publisher": "Tor Publishing Group",
+      "isbn": "9781250236227",
+      "timestamp": 1758264895027,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0293-1/{C7300F54-562C-405B-935A-830C881E2CDA}IMG100.JPG",
+        "title": "The Briar Club",
+        "color": "#C3A25B",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Briar Club",
+        "url": "https://share.libbyapp.com/title/10234676",
+        "titleId": "10234676"
+      },
+      "author": "Kate Quinn",
+      "publisher": "HarperCollins",
+      "isbn": "9780063244764",
+      "timestamp": 1758095016532,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0439-1/{7F19308B-74E6-41AD-8B9D-3943B4829D54}IMG100.JPG",
+        "title": "The Ministry of Time",
+        "color": "#000000",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Ministry of Time",
+        "url": "https://share.libbyapp.com/title/10217112",
+        "titleId": "10217112"
+      },
+      "author": "Kaliane Bradley",
+      "publisher": "Avid Reader Press / Simon & Schuster",
+      "isbn": "9781668045169",
+      "timestamp": 1757659859600,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0111-1/{9B74F57C-B1B1-4EF7-925F-56E88ABFD800}Img100.jpg",
+        "title": "Middlemarch",
+        "color": "#37565B",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Middlemarch",
+        "url": "https://share.libbyapp.com/title/468828",
+        "titleId": "468828"
+      },
+      "author": "George Eliot",
+      "publisher": "Random House Publishing Group",
+      "isbn": "9780679641414",
+      "timestamp": 1757281911897,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0111-1/{2F67B10D-4DB8-49FE-A12B-3FCB03184AAB}IMG100.JPG",
+        "title": "The Secret History",
+        "color": "#060701",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Secret History",
+        "url": "https://share.libbyapp.com/title/647395",
+        "titleId": "647395"
+      },
+      "author": "Donna Tartt",
+      "publisher": "Knopf Doubleday Publishing Group",
+      "isbn": "9780307765697",
+      "timestamp": 1756073893655,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/2390-1/{1FAAEEE5-25A7-4CB9-A65A-423FAD8ED207}IMG100.JPG",
+        "title": "Intermezzo",
+        "color": "#DDCCBA",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Intermezzo",
+        "url": "https://share.libbyapp.com/title/10528258",
+        "titleId": "10528258"
+      },
+      "author": "Sally Rooney",
+      "publisher": "Farrar, Straus and Giroux",
+      "isbn": "9780374602642",
+      "timestamp": 1755589513683,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0293-1/{1A432D41-C313-4DB1-9614-A8DCD0A04815}IMG100.JPG",
+        "title": "The City of Brass",
+        "color": "#000000",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The City of Brass",
+        "url": "https://share.libbyapp.com/title/3166101",
+        "titleId": "3166101"
+      },
+      "author": "S. A. Chakraborty",
+      "publisher": "HarperCollins",
+      "isbn": "9780062678126",
+      "timestamp": 1754730332999,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0293-1/{19FB051A-3474-49E3-A26A-B30C802838F6}IMG100.JPG",
+        "title": "A Closed and Common Orbit",
+        "color": "#191718",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "A Closed and Common Orbit",
+        "url": "https://share.libbyapp.com/title/2620140",
+        "titleId": "2620140"
+      },
+      "author": "Becky Chambers",
+      "publisher": "HarperCollins",
+      "isbn": "9780062569424",
+      "timestamp": 1754293968733,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/6852-1/{AD4D87DF-2EB5-4F26-8F3F-D44339FC7662}IMG100.JPG",
+        "title": "Orbital",
+        "color": "#03030D",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Orbital",
+        "url": "https://share.libbyapp.com/title/9724722",
+        "titleId": "9724722"
+      },
+      "author": "Samantha Harvey",
+      "publisher": "Grove Atlantic",
+      "isbn": "9780802161550",
+      "timestamp": 1754030974907,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0293-1/{5878894C-3569-4BEB-8DD3-CB9CFD4941E1}Img100.jpg",
+        "title": "A Tree Grows in Brooklyn",
+        "color": "#F7EFE2",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "A Tree Grows in Brooklyn",
+        "url": "https://share.libbyapp.com/title/50841",
+        "titleId": "50841"
+      },
+      "author": "Betty Smith",
+      "publisher": "HarperCollins",
+      "isbn": "9780061803024",
+      "timestamp": 1753684483118,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0017-1/{267FE93D-E594-488B-B23B-A4EC0227B223}IMG100.JPG",
+        "title": "Translation State",
+        "color": "#E41F26",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Translation State",
+        "url": "https://share.libbyapp.com/title/9267753",
+        "titleId": "9267753"
+      },
+      "author": "Ann Leckie",
+      "publisher": "Orbit",
+      "isbn": "9780316290241",
+      "timestamp": 1752789667162,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0293-1/{A42E2292-5350-4F57-990C-1B5110B98F86}IMG100.JPG",
+        "title": "Unsheltered",
+        "color": "#F7F7EB",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Unsheltered",
+        "url": "https://share.libbyapp.com/title/3750491",
+        "titleId": "3750491"
+      },
+      "author": "Barbara Kingsolver",
+      "publisher": "HarperCollins",
+      "isbn": "9780062684745",
+      "timestamp": 1752541720073,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0293-1/{35693BC1-ADCE-4772-A29A-0C006448B454}IMG100.JPG",
+        "title": "Evenings and Weekends",
+        "color": "#C18D66",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Evenings and Weekends",
+        "url": "https://share.libbyapp.com/title/10034460",
+        "titleId": "10034460"
+      },
+      "author": "Oisín McKenna",
+      "publisher": "HarperCollins",
+      "isbn": "9780063319998",
+      "timestamp": 1752015425647,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0111-1/{02F58E3A-465D-4FF1-8B36-117C5CFDEC51}Img100.jpg",
+        "title": "Jane Eyre",
+        "color": "#0B0602",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Jane Eyre",
+        "url": "https://share.libbyapp.com/title/2370",
+        "titleId": "2370"
+      },
+      "author": "Charlotte Bronte",
+      "publisher": "Random House Publishing Group",
+      "isbn": "9780553898019",
+      "timestamp": 1751787114900,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0293-1/{0485067B-DBD5-4A72-B90E-063272FCD4AD}Img100.jpg",
+        "title": "Five Little Indians",
+        "color": "#000000",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Five Little Indians",
+        "url": "https://share.libbyapp.com/title/4896544",
+        "titleId": "4896544"
+      },
+      "author": "Michelle Good",
+      "publisher": "HarperCollins Canada",
+      "isbn": "9781443459198",
+      "timestamp": 1750663276896,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/2390-1/{26098795-D05E-4079-A06F-0329805C2996}IMG100.JPG",
+        "title": "The Nightingale",
+        "color": "#00232F",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Nightingale",
+        "url": "https://share.libbyapp.com/title/1681913",
+        "titleId": "1681913"
+      },
+      "author": "Kristin Hannah",
+      "publisher": "St. Martin's Publishing Group",
+      "isbn": "9781466850606",
+      "timestamp": 1750326911269,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/2390-1/{13AF8E8A-FC3C-4351-8D87-1C4DFD588988}IMG100.JPG",
+        "title": "All the Water in the World",
+        "color": "#95CBE3",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "All the Water in the World",
+        "url": "https://share.libbyapp.com/title/10663676",
+        "titleId": "10663676"
+      },
+      "author": "Eiren Caffall",
+      "publisher": "St. Martin's Publishing Group",
+      "isbn": "9781250353535",
+      "timestamp": 1749801607219,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0017-1/{52FA4B5D-1473-4574-8F2F-6F0181256BC0}Img100.jpg",
+        "title": "The Goldfinch",
+        "color": "#F3E0B5",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Goldfinch",
+        "url": "https://share.libbyapp.com/title/1223597",
+        "titleId": "1223597"
+      },
+      "author": "Donna Tartt",
+      "publisher": "Little, Brown and Company",
+      "isbn": "9780316248679",
+      "timestamp": 1749280739659,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/1523-1/{0DBF49C9-3BDB-414A-AD9D-6DA75FEBE5BE}IMG100.JPG",
+        "title": "Everything Is Tuberculosis",
+        "color": "#FFF081",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Everything Is Tuberculosis",
+        "url": "https://share.libbyapp.com/title/11256357",
+        "titleId": "11256357"
+      },
+      "author": "John Green",
+      "publisher": "Penguin Young Readers Group",
+      "isbn": "9781101592410",
+      "timestamp": 1747891204534,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0293-1/{5A05C7B9-66D0-45FB-865D-75A664462F1A}IMG100.JPG",
+        "title": "The Long Way to a Small, Angry Planet",
+        "color": "#121317",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Long Way to a Small, Angry Planet",
+        "url": "https://share.libbyapp.com/title/2245998",
+        "titleId": "2245998"
+      },
+      "author": "Becky Chambers",
+      "publisher": "HarperCollins",
+      "isbn": "9780062444127",
+      "timestamp": 1747402802160,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0293-1/{C6497E4E-06F9-4340-B0EB-CAAA9311763F}Img100.jpg",
+        "title": "Commonwealth",
+        "color": "#F5F3F8",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Commonwealth",
+        "url": "https://share.libbyapp.com/title/2525929",
+        "titleId": "2525929"
+      },
+      "author": "Ann Patchett",
+      "publisher": "HarperCollins",
+      "isbn": "9780062491817",
+      "timestamp": 1746772575509,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/2390-1/{B75EC4DF-58B0-4C45-B876-04EC057DFCBD}Img100.jpg",
+        "title": "A Door Into Ocean",
+        "color": "#090708",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "A Door Into Ocean",
+        "url": "https://share.libbyapp.com/title/624083",
+        "titleId": "624083"
+      },
+      "author": "Joan Slonczewski",
+      "publisher": "Tor Publishing Group",
+      "isbn": "9781429963657",
+      "timestamp": 1746257739639,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0111-1/{38476C31-7164-4C7F-B6A3-C5D03FE53E55}IMG100.JPG",
+        "title": "The Bluest Eye",
+        "color": "#212322",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Bluest Eye",
+        "url": "https://share.libbyapp.com/title/116987",
+        "titleId": "116987"
+      },
+      "author": "Toni Morrison",
+      "publisher": "Knopf Doubleday Publishing Group",
+      "isbn": "9780307386588",
+      "timestamp": 1745738419055,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0293-1/{1907B6C3-4B5F-40FC-AA4D-E070DE447282}IMG100.JPG",
+        "title": "The Bell Jar",
+        "color": "#004252",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Bell Jar",
+        "url": "https://share.libbyapp.com/title/2278199",
+        "titleId": "2278199"
+      },
+      "author": "Sylvia Plath",
+      "publisher": "HarperCollins",
+      "isbn": "9780062444479",
+      "timestamp": 1745394115194,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0293-1/{D0D8269C-589D-48D1-9152-10FE2F502F71}IMG100.JPG",
+        "title": "Their Eyes Were Watching God",
+        "color": "#196064",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Their Eyes Were Watching God",
+        "url": "https://share.libbyapp.com/title/51182",
+        "titleId": "51182"
+      },
+      "author": "Zora Neale Hurston",
+      "publisher": "HarperCollins",
+      "isbn": "9780061758126",
+      "timestamp": 1744957481252,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0111-1/{EE65CE94-DC8C-425E-A717-6B5ADE27FBE4}IMG100.JPG",
+        "title": "Wuthering Heights",
+        "color": "#B02250",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Wuthering Heights",
+        "url": "https://share.libbyapp.com/title/36735",
+        "titleId": "36735"
+      },
+      "author": "Emily Bronte",
+      "publisher": "Random House Publishing Group",
+      "isbn": "9780553898026",
+      "timestamp": 1744442054863,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/1523-1/{252F2EAA-F155-4E5A-B19F-7364CCEFB236}Img100.jpg",
+        "title": "A Song for a New Day",
+        "color": "#5F4200",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "A Song for a New Day",
+        "url": "https://share.libbyapp.com/title/4470755",
+        "titleId": "4470755"
+      },
+      "author": "Sarah Pinsker",
+      "publisher": "Penguin Publishing Group",
+      "isbn": "9781984802590",
+      "timestamp": 1743924183948,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0439-1/{2E69738A-B800-489E-B974-F53712A162D0}IMG100.JPG",
+        "title": "Harriet Tubman: Live in Concert",
+        "color": "#EEE4D8",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Harriet Tubman: Live in Concert",
+        "url": "https://share.libbyapp.com/title/10824215",
+        "titleId": "10824215"
+      },
+      "author": "Bob the Drag Queen",
+      "publisher": "Gallery Books",
+      "isbn": "9781668061992",
+      "timestamp": 1743404444295,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0111-1/{66743FD2-FBAD-4205-B6D0-6E99C29221AA}IMG100.JPG",
+        "title": "Beloved",
+        "color": "#8D2033",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Beloved",
+        "url": "https://share.libbyapp.com/title/148288",
+        "titleId": "148288"
+      },
+      "author": "Toni Morrison",
+      "publisher": "Knopf Doubleday Publishing Group",
+      "isbn": "9780307388629",
+      "timestamp": 1743147421457,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0293-1/{8CF641E9-1791-41DE-92D1-8BF860773509}IMG100.JPG",
+        "title": "Life as We Knew It",
+        "color": "#5B689C",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Life as We Knew It",
+        "url": "https://share.libbyapp.com/title/573794",
+        "titleId": "573794"
+      },
+      "author": "Susan Beth Pfeffer",
+      "publisher": "HarperCollins",
+      "isbn": "9780547415994",
+      "timestamp": 1742799348711,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/1523-1/{18729B09-001B-4076-BC43-61F73362B8A3}Img100.jpg",
+        "title": "The Vanishing Half",
+        "color": "#FF90D2",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Vanishing Half",
+        "url": "https://share.libbyapp.com/title/4948153",
+        "titleId": "4948153"
+      },
+      "author": "Brit Bennett",
+      "publisher": "Penguin Publishing Group",
+      "isbn": "9780525536970",
+      "timestamp": 1742541828436,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/1523-1/{CF7E775C-062F-4946-8F53-C3D82862AC74}IMG100.JPG",
+        "title": "A Tale for the Time Being",
+        "color": "#DB4D0F",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "A Tale for the Time Being",
+        "url": "https://share.libbyapp.com/title/981120",
+        "titleId": "981120"
+      },
+      "author": "Ruth Ozeki",
+      "publisher": "Penguin Publishing Group",
+      "isbn": "9781101606254",
+      "timestamp": 1742363126299,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/1523-1/{104A32AA-6A10-45BC-A5FC-88CCBFAF7101}Img100.jpg",
+        "title": "The Space Between the Stars",
+        "color": "#662B7D",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Space Between the Stars",
+        "url": "https://share.libbyapp.com/title/3021366",
+        "titleId": "3021366"
+      },
+      "author": "Anne Corlett",
+      "publisher": "Penguin Publishing Group",
+      "isbn": "9780399585128",
+      "timestamp": 1741764668873,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0111-1/{BEA8ED96-6FA1-4809-B159-34C91CB78501}IMG100.JPG",
+        "title": "Kindred",
+        "color": "#1A1915",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Kindred",
+        "url": "https://share.libbyapp.com/title/208574",
+        "titleId": "208574"
+      },
+      "author": "Octavia E. Butler",
+      "publisher": "Beacon Press",
+      "isbn": "9780807083703",
+      "timestamp": 1741764646232,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0293-1/{BE15A2BE-7B1C-489A-BF84-328722E9981C}IMG100.JPG",
+        "title": "The Handmaid's Tale",
+        "color": "#8C311F",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Handmaid's Tale",
+        "url": "https://share.libbyapp.com/title/574458",
+        "titleId": "574458"
+      },
+      "author": "Margaret Atwood",
+      "publisher": "HarperCollins",
+      "isbn": "9780547345666",
+      "timestamp": 1741334599164,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/1523-1/{6E53605A-84BB-4D6F-976D-D5525671BDEF}Img100.jpg",
+        "title": "The Left Hand of Darkness",
+        "color": "#5DC2D6",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Left Hand of Darkness",
+        "url": "https://share.libbyapp.com/title/2232544",
+        "titleId": "2232544"
+      },
+      "author": "Ursula K. Le Guin",
+      "publisher": "Penguin Publishing Group",
+      "isbn": "9781101665398",
+      "timestamp": 1741334592299,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/0111-1/{FFA3548D-1307-4BF5-A15C-F8431F4C34F9}Img100.jpg",
+        "title": "The God of Small Things",
+        "color": "#AB6656",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The God of Small Things",
+        "url": "https://share.libbyapp.com/title/504822",
+        "titleId": "504822"
+      },
+      "author": "Arundhati Roy",
+      "publisher": "Random House Publishing Group",
+      "isbn": "9781588367839",
+      "timestamp": 1741334581245,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0293-1/{66874492-3F83-4F66-A3B0-354D0D8D5A78}IMG100.JPG",
+        "title": "The Giver",
+        "color": "#E0E0DE",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Giver",
+        "url": "https://share.libbyapp.com/title/574435",
+        "titleId": "574435"
+      },
+      "author": "Lois Lowry",
+      "publisher": "HarperCollins",
+      "isbn": "9780547345901",
+      "timestamp": 1741334573911,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/2363-1/{44F6721E-6D8F-42AD-AD45-E8D8B8F6B251}IMG100.JPG",
+        "title": "The Color Purple",
+        "color": "#FFFFFF",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Color Purple",
+        "url": "https://share.libbyapp.com/title/645084",
+        "titleId": "645084"
+      },
+      "author": "Alice Walker",
+      "publisher": "Open Road Media",
+      "isbn": "9781504093538",
+      "timestamp": 1741334567547,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img2.od-cdn.com/ImageType-100/0017-1/{BE9EB9FF-63DD-4B21-BC6D-47C6A4A37D88}IMG100.JPG",
+        "title": "In the Time of the Butterflies",
+        "color": "#68659E",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "In the Time of the Butterflies",
+        "url": "https://share.libbyapp.com/title/1224570",
+        "titleId": "1224570"
+      },
+      "author": "Julia Alvarez",
+      "publisher": "Little, Brown and Company",
+      "isbn": "9781616200992",
+      "timestamp": 1741334557377,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/0111-1/{71756B04-EB6F-44D2-B2EA-6C92FBF44658}IMG100.JPG",
+        "title": "Station Eleven",
+        "color": "#251C2D",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "Station Eleven",
+        "url": "https://share.libbyapp.com/title/1638062",
+        "titleId": "1638062"
+      },
+      "author": "Emily St. John Mandel",
+      "publisher": "Knopf Doubleday Publishing Group",
+      "isbn": "9780385353311",
+      "timestamp": 1741334549179,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/1523-1/{A873CB28-F4B2-4A13-935C-D36488BC7E0E}Img100.jpg",
+        "title": "The Secret Life of Bees",
+        "color": "#B5BDA8",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Secret Life of Bees",
+        "url": "https://share.libbyapp.com/title/204691",
+        "titleId": "204691"
+      },
+      "author": "Sue Monk Kidd",
+      "publisher": "Penguin Publishing Group",
+      "isbn": "9781101010969",
+      "timestamp": 1741334541061,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img3.od-cdn.com/ImageType-100/1523-1/{26BFAA6D-4843-4294-B20A-F674964C696F}IMG100.JPG",
+        "title": "The Kitchen God's Wife",
+        "color": "#F2E9DA",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Kitchen God's Wife",
+        "url": "https://share.libbyapp.com/title/224698",
+        "titleId": "224698"
+      },
+      "author": "Amy Tan",
+      "publisher": "Penguin Publishing Group",
+      "isbn": "9781101007150",
+      "timestamp": 1741334529859,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    },
+    {
+      "cover": {
+        "contentType": "image/jpeg",
+        "url": "https://img1.od-cdn.com/ImageType-100/2363-1/{2605FDF1-58C0-46A4-BD16-C77BBC0FD248}IMG100.JPG",
+        "title": "The Female Man",
+        "color": "#2F3438",
+        "format": "ebook"
+      },
+      "title": {
+        "text": "The Female Man",
+        "url": "https://share.libbyapp.com/title/3875777",
+        "titleId": "3875777"
+      },
+      "author": "Joanna Russ",
+      "publisher": "Open Road Media Sci-Fi & Fantasy",
+      "isbn": "9781504050937",
+      "timestamp": 1741334520646,
+      "library": {
+        "text": "Multnomah County Library",
+        "url": "https://libbyapp.com/library/multcolib",
+        "key": "multcolib"
+      }
+    }
+  ]
+}
